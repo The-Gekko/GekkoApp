@@ -1,7 +1,5 @@
 <p align="center">
-  <img src="Gekko%20APP.png" alt="GekkoApp" width="320"/>
-  <br/>
-  <em>Imagen hecha con IA · Gemini en su modelo Nano Banana</em>
+  <img src=".github/assets/banner.jpg" width="100%" alt="GekkoApp · Control Center: todo tu entorno en un clic (Arch, Garuda, Solus · Rust + Tauri), con Samilly y Gekko"/>
 </p>
 
 # 🚀 GekkoApp: Control Center de The-Gekko
