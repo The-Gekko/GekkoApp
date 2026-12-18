@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.jpg" width="100%" alt="GekkoApp · Control Center: todo tu entorno en un clic (Arch, Garuda, Solus · Rust + Tauri), con Samilly y Gekko"/>
+  <img src=".github/assets/icon.png" width="220" alt="GekkoApp · Control Center, con Gekko"/>
 </p>
 
 # 🚀 GekkoApp: Control Center de The-Gekko
